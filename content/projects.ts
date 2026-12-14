@@ -50,9 +50,9 @@ export const projects: Project[] = [
     brief: [
       { label: "Problem", text: "ERA5's wind speeds are off by different amounts in different places and seasons, so one national correction factor leaves the local errors in place." },
       { label: "What I built", text: "A Python library that learns corrections from observed generation, at the finest resolution the data supports, and maps them onto the ERA5 grid." },
-      { label: "Result", text: "16 to 79% less capacity-factor error across 12 European countries in the PhD; since then, validated in fifteen regions on four continents." },
+      { label: "Result", text: "16 to 79% less capacity-factor error across 12 European countries in the PhD. Since then it has been validated in fifteen regions on four continents." },
     ],
-    role: "Author and maintainer. I wrote the method and its first validation by hand during the PhD. Since mid-2026 Claude Code writes much of the code under my direction; the scientific decisions and releases are mine.",
+    role: "Author and maintainer. I wrote the method and its first validation by hand during the PhD. Since mid-2026 Claude Code writes much of the code under my direction, and the scientific decisions and releases stay with me.",
     status: { tone: "ok", text: "Maintained · v0.6.0" },
     facts: [
       { label: "Release", value: "v0.6.0" },
@@ -75,12 +75,12 @@ export const projects: Project[] = [
             { src: "/work/control-points.png", width: 1263, height: 766, alt: "Maps of Europe showing scalar and offset correction factors at 1,729 control points" },
           ],
           caption:
-            "Correction factors at the 1,729 control points: (a) the scalar α, (b) the offset β. Turbine-level data is dense in Denmark, Germany and the UK; elsewhere the points come from national generation. From my thesis, Fig. 4.1.",
+            "Correction factors at the 1,729 control points: (a) the scalar α, (b) the offset β. Turbine-level data is dense in Denmark, Germany and the UK. Elsewhere the points come from national generation. From my thesis, Fig. 4.1.",
         },
         bullets: [
           "A Python rewrite of Iain Staffell's Virtual Wind Farm model, which underpins the wind simulations on Renewables.ninja, implementing the granular method from my 2024 Energy paper.",
           "Turbines are clustered spatially and their generation grouped in time. A scalar and an offset are fitted per cluster and period against observed generation, then applied to ERA5 wind speeds.",
-          "Correction factors from control points are interpolated onto the native ERA5 0.25° grid. Four interpolation methods were compared under spatial cross-validation; inverse distance weighting was chosen for bounded extrapolation and stability where control points are unevenly spread.",
+          "Correction factors from control points are interpolated onto the native ERA5 0.25° grid. Four interpolation methods were compared under spatial cross-validation. I chose inverse distance weighting because it never extrapolates beyond the values it is given and stays stable where control points are unevenly spread.",
           "Observed generation is sourced and vetted per country, from individual turbines up to whole countries: ENTSO-E, AEMO, CAMMESA, CEN, EIA, EMI, ONS and UK sources, with registries such as the Marktstammdatenregister and REPD for turbine metadata.",
         ],
       },
@@ -115,7 +115,7 @@ export const projects: Project[] = [
         bullets: [
           "Terrain-informed machine learning, 27 features across 23,009 turbines in Denmark, the UK and Germany. Random cross-validation gave R² of 0.35 to 0.41. Nearby turbines share weather, so those folds were not independent.",
           "Under spatial cross-validation the ranking changed: Elastic Net 0.295, Ridge 0.293, random forest 0.271, gradient boosting 0.261. Holding out the UK, the random forest fell to −0.376 and Ridge was the only model above zero.",
-          "I reported the lower figures and kept geometric interpolation as the published method. A feature ablation showed ERA5's own wind climatology carries most of the predictable signal; turbine and land-cover features added almost nothing.",
+          "I reported the lower figures and kept geometric interpolation as the published method. A feature ablation showed ERA5's own wind climatology carries most of the predictable signal. Turbine and land-cover features added almost nothing.",
           "Norway's hourly per-plant file turned out to be modelled rather than measured, so Norway is not used as a validation fold.",
         ],
       },
@@ -123,8 +123,8 @@ export const projects: Project[] = [
         title: "Engineering",
         kicker: "Research code made usable",
         bullets: [
-          "v0.6.0 (October 2026) carries its own Zenodo DOI: 868 commits and 94 merged pull requests, maintained and directed by me. The method and its first validation were written by hand during the PhD; since mid-2026 Claude Code writes much of the code under my direction, and the repository says so.",
-          "963 test functions across 105 files in that release; CI on a Python 3.10 to 3.13 matrix with ruff and mypy enforced, PEP 561 typing, and Sphinx docs built with warnings as errors.",
+          "v0.6.0 (October 2026) carries its own Zenodo DOI: 868 commits and 94 merged pull requests, maintained and directed by me. The method and its first validation were written by hand during the PhD. Since mid-2026 Claude Code writes much of the code under my direction, and the repository says so.",
+          "That release has 963 test functions across 105 files, and CI runs on a Python 3.10 to 3.13 matrix with ruff and mypy enforced, PEP 561 typing, and Sphinx docs built with warnings as errors.",
           "Docker exercised in CI, every example script executed in CI, import-linter layer contracts, pre-commit, Dependabot and semantic versioning.",
           "The validation scorecard is re-run end to end from one commit on a clean tree. Every run manifest records the commit, whether the tree was dirty, and library versions. Superseded results are kept with dated correction notices, not deleted.",
           "The scorecard flags its own weak rows: 7 of 9 turbine-level rows rest on at least one degenerate fit, and only Denmark and New Zealand are clean.",
@@ -134,7 +134,7 @@ export const projects: Project[] = [
       {
         title: "Who uses it",
         intro:
-          "PyVWF became a package when MSc and PhD students started projects on top of it. When a PhD student could not get their own data into the model, I wrote a documented input framework with an example notebook. They got their data working, and I used the same pipeline to integrate much more data myself.",
+          "PyVWF became a package when MSc and PhD students started projects on top of it. When a PhD student could not get their own data into the model, I wrote a documented input framework with an example notebook. They got their data working, and I used the same pipeline to integrate much more data myself. In November 2026 an outside developer extending PyVWF to Canada contributed a second way to download ERA5, from Google's cloud copy, after the Copernicus queue had slowed to hours per request. I reviewed it over several rounds and merged it.",
       },
     ],
   },
@@ -152,9 +152,9 @@ export const projects: Project[] = [
     brief: [
       { label: "Problem", text: "Energy system models plan decades of investment on wind inputs that are rarely questioned." },
       { label: "What I built", text: "A public fork of PyPSA-Eur that adds bias-corrected wind, density-tiered wake losses and a way to split offshore regions without redrawing the grid." },
-      { label: "Result", text: "Wake losses cut optimal offshore wind capacity by 36 to 46% at every scale tested; against ENTSO-E 2023 generation, the corrected model improved 9 of 11 country and technology series." },
+      { label: "Result", text: "Wake losses cut optimal offshore wind capacity by 36 to 46% at every scale tested. Against ENTSO-E 2023 generation, the corrected model improved 9 of 11 country and technology series." },
     ],
-    role: "The three extensions and the analysis layer are mine. The physical wake-loss relation came from a postdoctoral colleague; the density-tiered form and its implementation in PyPSA-Eur are mine.",
+    role: "The three extensions and the analysis layer are mine. The physical wake-loss relation came from a postdoctoral colleague, and the density-tiered form and its implementation in PyPSA-Eur are mine.",
     status: { tone: "neutral", text: "Complete · PhD Part II" },
     sections: [
       {
@@ -173,7 +173,7 @@ export const projects: Project[] = [
         },
         bullets: [
           "Integrated the gridded PyVWF corrections into the PyPSA-Eur wind resource pipeline, upstream at wind-speed level.",
-          "A density-tiered wake-loss correction where losses scale with installed capacity density rather than absolute capacity, which makes it consistent across resolutions by construction. The underlying physical relation came from a postdoctoral colleague; the density-tiered form and its implementation in PyPSA-Eur are mine.",
+          "A density-tiered wake-loss correction where losses scale with installed capacity density rather than absolute capacity, which makes it consistent across resolutions by construction. The underlying physical relation came from a postdoctoral colleague, and the density-tiered form and its implementation in PyPSA-Eur are mine.",
           "A spatial splitting algorithm that decouples offshore wind resource resolution from network topology, so offshore detail can increase without redrawing the grid.",
           "A factorial design, bias × wake × resolution, run on a regional sector-coupled North Sea system and a 25-country continental network.",
         ],

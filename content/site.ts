@@ -20,7 +20,7 @@ export const contact = {
   eligibility: "UK right to work, no sponsorship needed",
 };
 
-export const lastUpdated = "9 November 2026";
+export const lastUpdated = "14 December 2026";
 
 /* Featured on the home page. Thumbnails are either a thesis figure or a
    small drawn tile; every status line is checked against the profile. */
@@ -101,10 +101,16 @@ export const codeAndData = [
 
 export const experience = [
   {
+    when: "2026 – now",
+    role: "Independent Researcher",
+    org: "Open energy data",
+    note: "Developing PyVWF since the PhD, now validated in fifteen regions on four continents, and Wind Generation Sources, an open catalogue of observed wind generation data.",
+  },
+  {
     when: "2021 – 2026",
     role: "PhD Researcher",
     org: "Imperial College London",
-    note: "Wind resource modelling and energy system representation. EPSRC and Shell Industrial CASE award; co-supervised an MSc project that became a paper in Energy.",
+    note: "Wind resource modelling and energy system representation. Funded by an EPSRC and Shell Industrial CASE award. I co-supervised an MSc project that became a paper in Energy.",
   },
   {
     when: "2021",
@@ -135,7 +141,7 @@ export const work: Item[] = [
     slug: "pyvwf",
     meta: "Author · open source",
     summary:
-      "A Python rewrite of the Virtual Wind Farm model behind the wind simulations on Renewables.ninja, implementing the granular bias-correction method from my 2024 Energy paper. It trains correction factors against observed generation at turbine, regional or national scale and applies them to ERA5. Since the PhD it has been validated against observed generation in fifteen regions on four continents. The v0.6.0 release carries a Zenodo DOI; I maintain and direct it, with Claude Code writing much of the code since mid-2026.",
+      "A Python rewrite of the Virtual Wind Farm model behind the wind simulations on Renewables.ninja, implementing the granular bias-correction method from my 2024 Energy paper. It trains correction factors against observed generation at turbine, regional or national scale and applies them to ERA5. Since the PhD it has been validated against observed generation in fifteen regions on four continents. The v0.6.0 release carries a Zenodo DOI. I maintain and direct it, and Claude Code has written much of the code since mid-2026.",
     tech: "Python · Xarray · Dask · SciPy · scikit-learn · pytest · GitHub Actions · ruff · mypy · Sphinx · Docker",
     url: "https://github.com/ellyess/PyVWF",
     linkLabel: "View on GitHub",
@@ -154,7 +160,7 @@ export const work: Item[] = [
     title: "Wind Generation Sources",
     meta: "Open data catalogue · 2026",
     summary:
-      "An open catalogue of where to find observed wind generation data, country by country: 154 sources covering 164 countries, each with what it publishes, how to get it, its licence as read on the publisher's own page, and its known traps with evidence. A weekly GitHub Actions job checks every link, runs the access snippets and compares each keyless source's 2024 total with a national reference. Built with Claude Code under my direction; I have reviewed 15 of the 154 entries so far, and the site marks the rest as unreviewed.",
+      "An open catalogue of where to find observed wind generation data, country by country: 154 sources covering 164 countries, each with what it publishes, how to get it, its licence as read on the publisher's own page, and its known traps with evidence. A weekly GitHub Actions job checks every link, runs the access snippets and compares each keyless source's 2024 total with a national reference. Built with Claude Code under my direction. I have reviewed 15 of the 154 entries so far, and the site marks the rest as unreviewed.",
     tech: "Python · JSON Schema · pytest · GitHub Actions · Svelte · MapLibre",
     url: "https://ellyess.github.io/wind-generation-sources/",
     linkLabel: "Open catalogue",
@@ -173,7 +179,7 @@ export const work: Item[] = [
     title: "ERA5 windstorm × Oasis LMF",
     meta: "Catastrophe modelling · 2026",
     summary:
-      "Reproduced the Oasis LMF PiWind example model end to end, then ran a single-site exposure sensitivity study comparing AAL and EP curves, ground-up against insured. It is a reproduction and a sensitivity study, not a catastrophe model; the event set and vulnerability curves are PiWind's example data.",
+      "Reproduced the Oasis LMF PiWind example model end to end, then ran a single-site exposure sensitivity study comparing AAL and EP curves, ground-up against insured. The event set and vulnerability curves are PiWind's example data, so it is a reproduction and a sensitivity study, not a catastrophe model.",
     tech: "Python · oasislmf · AAL · OEP / AEP",
     url: "https://github.com/ellyess/era5-windstorm-oasis",
     linkLabel: "View on GitHub",
@@ -200,7 +206,7 @@ export const work: Item[] = [
     title: "LLM personas against real UK opinion",
     meta: "AI evaluation",
     summary:
-      "An evaluation harness testing whether populations of LLM personas reproduce the distribution of opinion in two nationally representative UK surveys. Five prompt-level persona methods, two Claude models, distribution metrics (TVD, JSD) with bootstrap confidence intervals, and diagnostics for a model being right for the wrong reasons.",
+      "Python code that tests whether populations of LLM personas reproduce the distribution of opinion in two nationally representative UK surveys. Five prompt-level persona methods, two Claude models, distribution metrics (TVD, JSD) with bootstrap confidence intervals, and diagnostics for a model being right for the wrong reasons.",
     tech: "Python · Anthropic API · Docker · bootstrap CIs",
     url: "https://github.com/ellyess/llm-persona-research",
     linkLabel: "View on GitHub",
@@ -277,24 +283,6 @@ export const thesis = {
 
 export const codeItems: Item[] = [
   ...work,
-  {
-    title: "OBK Gear Optimiser",
-    meta: "Side project",
-    summary:
-      "Streamlit app for constrained multi-objective optimisation of kart-racing builds: exhaustive enumeration across five part categories, weighted scores, hard constraints and side-by-side comparison.",
-    tech: "Python · Streamlit · Pandas",
-    url: "https://obk-gear-optimiser.streamlit.app/",
-    linkLabel: "Open app",
-  },
-  {
-    title: "Guild availability tracker",
-    meta: "Side project",
-    summary:
-      "Static PyScript site on GitHub Pages with shared state in a Supabase Postgres table over its REST API, and weekly reset logic.",
-    tech: "PyScript · Supabase · Postgres · GitHub Pages",
-    url: "https://ellyess.github.io/OBK-Swax-GT/",
-    linkLabel: "Open app",
-  },
   {
     title: "Fool's Ascension",
     meta: "In development",
