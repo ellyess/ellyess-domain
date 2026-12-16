@@ -24,9 +24,9 @@ const mono = IBM_Plex_Mono({
   weight: ["400", "500"],
 });
 
-const TITLE = "Ellyess Benmoufok | Climate Data Scientist & Research Software Engineer";
+const TITLE = "Ellyess Benmoufok | Data Scientist | Python, Machine Learning | Energy & Climate";
 const DESCRIPTION =
-  "Wind resource modelling, ERA5 reanalysis bias correction, weather and climate data validation, and research software in Python. PhD in Computational Science & Data Science, Imperial College London. London, open to remote and hybrid roles.";
+  "Python modelling and machine learning, checked against what was actually measured. So far that has been weather, wind and energy: ERA5 reanalysis bias correction, energy system modelling and open-source research software. PhD in Computational Science & Data Science, Imperial College London. London, open to remote and hybrid roles in any field.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ellyess.com"),
@@ -39,6 +39,10 @@ export const metadata: Metadata = {
   authors: [{ name: "Ellyess Benmoufok", url: "https://ellyess.com" }],
   keywords: [
     "Ellyess Benmoufok",
+    "data scientist",
+    "Python modelling",
+    "machine learning",
+    "scientific machine learning",
     "climate data scientist",
     "energy data scientist",
     "research software engineer",

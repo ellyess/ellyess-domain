@@ -12,9 +12,10 @@ export default function HomePage() {
       <section className="max-w-[860px]">
         <span className="tick mb-[26px]" aria-hidden />
         <h1 className="display text-[30px] leading-[1.3] [text-wrap:pretty] md:text-[44px]">
-          Hi, I&apos;m Ellyess. I build and check the{" "}
-          <a href="#work" className="word">weather and climate data</a> that{" "}
-          <a href="#work" className="word">wind and energy models</a> run on, and the{" "}
+          Hi, I&apos;m Ellyess. I build{" "}
+          <a href="#work" className="word">Python models</a> and check them against what was
+          actually measured. So far that&apos;s been{" "}
+          <a href="#work" className="word">weather, wind and energy</a>, with the{" "}
           <Link href="/code" className="word">open-source software</Link> that makes it usable. PhD,{" "}
           <Link href="/research" className="word">Imperial College London</Link>.
         </h1>
@@ -36,6 +37,9 @@ export default function HomePage() {
         <p className="mt-4 flex items-start gap-2.5 text-[14px] text-[var(--muted)]">
           <span className="mt-[7px] h-2 w-2 shrink-0 rounded-full bg-[var(--ok)]" aria-hidden />
           <span>Available now · London · remote or hybrid · UK right to work, no sponsorship needed</span>
+        </p>
+        <p className="mt-2 pl-[18px] text-[14px] text-[var(--muted)]">
+          Looking for Python modelling work at a small company, in any field.
         </p>
       </section>
 

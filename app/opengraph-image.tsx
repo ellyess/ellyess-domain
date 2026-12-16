@@ -5,6 +5,6 @@ export const contentType = "image/png";
 
 export default function OpenGraphImage() {
   return renderShareCard(
-    "Wind resource modelling, climate data validation and research software in Python.",
+    "Python models checked against what was actually measured, mostly for weather, wind and energy.",
   );
 }

@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Ellyess Benmoufok | Climate Data Scientist & Research Software Engineer",
+    name: "Ellyess Benmoufok | Data Scientist | Python, Machine Learning | Energy & Climate",
     short_name: "Ellyess",
     description:
-      "Wind resource modelling, climate data validation and research software in Python.",
+      "Python models checked against what was actually measured, mostly for weather, wind and energy.",
     start_url: "/",
     display: "standalone",
     background_color: "#0b0e13",

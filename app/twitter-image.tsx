@@ -5,6 +5,6 @@ export const contentType = "image/png";
 
 export default function TwitterImage() {
   return renderShareCard(
-    "Wind power modelling, reanalysis bias correction, and scientific Python.",
+    "Python models checked against what was actually measured, mostly for weather, wind and energy.",
   );
 }
