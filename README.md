@@ -1,6 +1,7 @@
-# ellyess.com — Portfolio v1
+# ellyess.com
 
-Minimal, systems-oriented portfolio built with Next.js and Tailwind.
+The source for my personal site, [ellyess.com](https://www.ellyess.com): my research, open-source
+work and CV. Built with Next.js and Tailwind and deployed on Vercel.
 
 ## Stack
 
@@ -30,7 +31,8 @@ Open [http://localhost:3000](http://localhost:3000)
 
 - `app/` route pages and layout
 - `components/` reusable UI primitives
-- `content/site.ts` centralized placeholder content
+- `content/site.ts` site copy, experience and links
+- `content/projects.ts` the project cards
 - `app/opengraph-image.tsx` and `app/twitter-image.tsx` generated social cards
 - `app/manifest.ts` web app metadata route
 
